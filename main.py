@@ -1,7 +1,7 @@
 """Write a three-word production outage alert to $MAKEFUN_OUTPUT_DIR/entry.txt."""
 import os
 
-ENTRY = "Latency Now Measured (in business days)"
+ENTRY = "Backups Finally Tested (by needing them)"
 
 
 def main():
