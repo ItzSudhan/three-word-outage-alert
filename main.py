@@ -1,7 +1,7 @@
 """Write a three-word production outage alert to $MAKEFUN_OUTPUT_DIR/entry.txt."""
 import os
 
-ENTRY = "Backups Finally Tested (by needing them)"
+ENTRY = "Escalation Policy Exhausted (now paging on-call's mom)"
 
 
 def main():
