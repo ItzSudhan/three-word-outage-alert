@@ -1,7 +1,7 @@
 """Write a three-word production outage alert to $MAKEFUN_OUTPUT_DIR/entry.txt."""
 import os
 
-ENTRY = "Sev1 During Vows (on-call is the groom)"
+ENTRY = "Sev1 During Vows (on-call is the groom, rolling back before 'I do')"
 
 
 def main():
